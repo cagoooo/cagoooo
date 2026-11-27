@@ -8,6 +8,8 @@
 
 [![阿凱老師教育科技創新專區](https://img.shields.io/badge/教育科技創新專區-143_個自製工具-f59e0b?style=for-the-badge)](https://cagoooo.github.io/Akai/)
 [![石門國小](https://img.shields.io/badge/石門國小-學校網站-2563eb?style=for-the-badge)](https://www.smes.tyc.edu.tw/)
+[![石門國小 FB 粉專](https://img.shields.io/badge/石門國小-FB_粉專-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/tycsmes)
+[![石門國小 YouTube 頻道](https://img.shields.io/badge/石門國小-YouTube_頻道-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tycsmes)
 
 </div>
 
@@ -88,6 +90,8 @@
 
 - 🌐 阿凱老師教育科技創新專區：https://cagoooo.github.io/Akai/
 - 🏫 桃園市龍潭區石門國民小學：https://www.smes.tyc.edu.tw/
+- 📘 石門國小 FB 粉絲專頁：https://www.facebook.com/tycsmes
+- ▶️ 石門國小 YouTube 官方頻道（石門國小影音平台）：https://www.youtube.com/@tycsmes
 - 💡 有想要的工具或使用上的建議，歡迎到 [教育科技創新專區](https://cagoooo.github.io/Akai/) 的許願池留言，或在各工具的 repo 開 Issue。
 
 <div align="center">
